@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/daily-water-intake-site/static/css/main.43536793.css",
+    "main.js": "/daily-water-intake-site/static/js/main.31682d7c.js",
+    "index.html": "/daily-water-intake-site/index.html",
+    "main.43536793.css.map": "/daily-water-intake-site/static/css/main.43536793.css.map",
+    "main.31682d7c.js.map": "/daily-water-intake-site/static/js/main.31682d7c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.43536793.css",
+    "static/js/main.31682d7c.js"
+  ]
+}
